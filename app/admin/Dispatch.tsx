@@ -1,14 +1,15 @@
+import { useRouter } from "expo-router";
 import React, { useState } from "react";
-import { 
-  View, 
-  Text, 
-  StyleSheet, 
-  TouchableOpacity, 
-  ScrollView, 
-  StatusBar, 
+import {
   Alert,
+  Modal,
+  ScrollView,
+  StatusBar,
+  StyleSheet,
+  Text,
   TextInput,
-  Modal
+  TouchableOpacity,
+  View
 } from "react-native";
 
 // Icon components (replace with vector icons in production)
@@ -43,6 +44,7 @@ const FilterIcon = () => (
 );
 
 export default function Dispatch() {
+  const router = useRouter();
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedFilter, setSelectedFilter] = useState("all");
   const [showFilterModal, setShowFilterModal] = useState(false);
@@ -92,8 +94,12 @@ export default function Dispatch() {
   ];
 
   const handlePress = (action: string) => {
-    Alert.alert(`${action}`, `You selected ${action}`);
-    // Add navigation logic here
+    if (action === "View All Dispatched Orders") {
+      // Navigate to ViewAllAssignedOrders page
+      router.push("/admin/ViewAllAssignedOrders");
+    } else {
+      Alert.alert(`${action}`, `You selected ${action}`);
+    }
   };
 
   const handleViewOrder = (orderId: string) => {
@@ -159,19 +165,13 @@ export default function Dispatch() {
 
   const actionItems = [
     {
-      title: "View All Dispatched Orders",
+      title: "View All Assigned Orders",
       subtitle: "Monitor all dispatched deliveries",
       icon: <ViewIcon />,
       action: "View All Dispatched Orders",
       color: "#10B981",
     },
-    {
-      title: "Re-assign Orders",
-      subtitle: "Transfer orders to different drivers",
-      icon: <ReassignIcon />,
-      action: "Re-assign Orders",
-      color: "#F59E0B",
-    },
+    
   ];
 
   return (
@@ -180,7 +180,7 @@ export default function Dispatch() {
       
       {/* Header */}
       <View style={styles.header}>
-        <Text style={styles.title}>Dispatch Center</Text>
+        <Text style={styles.title}>Dispatcc Center</Text>
         <Text style={styles.subtitle}>Manage order dispatches and assignments</Text>
       </View>
 

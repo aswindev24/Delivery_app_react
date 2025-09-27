@@ -1,15 +1,15 @@
-import React, { useState, useEffect } from "react";
-import { 
-  View, 
-  Text, 
-  StyleSheet, 
-  TouchableOpacity, 
-  ScrollView, 
-  StatusBar, 
-  Modal,
-  TextInput,
+import React, { useEffect, useState } from "react";
+import {
   Alert,
-  Dimensions
+  Dimensions,
+  Modal,
+  ScrollView,
+  StatusBar,
+  StyleSheet,
+  Text,
+  TextInput,
+  TouchableOpacity,
+  View
 } from "react-native";
 
 const { width } = Dimensions.get("window");
@@ -171,10 +171,10 @@ export default function Track() {
           <Text style={styles.mapButtonIcon}>🗺️</Text>
           <Text style={styles.mapButtonText}>View All on Map</Text>
         </TouchableOpacity>
-        <TouchableOpacity style={styles.emergencyButton} onPress={handleEmergencyAlert}>
+        {/* <TouchableOpacity style={styles.emergencyButton} onPress={handleEmergencyAlert}>
           <Text style={styles.emergencyButtonIcon}>🚨</Text>
           <Text style={styles.emergencyButtonText}>Emergency</Text>
-        </TouchableOpacity>
+        </TouchableOpacity> */}
       </View>
 
       {/* Search and Filter */}

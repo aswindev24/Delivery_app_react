@@ -1,15 +1,15 @@
 // AdminHomeScreen.tsx
+import { useRouter } from "expo-router";
 import React from "react";
 import {
-  View,
-  Text,
-  StyleSheet,
-  TouchableOpacity,
-  StatusBar,
-  ScrollView,
   Alert,
+  ScrollView,
+  StatusBar,
+  StyleSheet,
+  Text,
+  TouchableOpacity,
+  View,
 } from "react-native";
-import { useRouter } from "expo-router";
 
 // Simple emoji icons (replace with vector-icons later)
 const Icon = ({ symbol }: { symbol: string }) => (
@@ -24,10 +24,10 @@ export default function AdminHomeScreen() {
   const handlePress = (action: string) => {
     switch (action) {
       case "Add Routes":
-        router.push("/admin/AssignRoutesToDriver");
+        router.push("/admin/ManageRoutes");
         break;
       case "View Orders":
-        Alert.alert("Info", "Orders screen will be implemented next");
+        router.push("/admin/ViewOrders");
         break;
       default:
         console.log(`Action ${action} not implemented yet`);

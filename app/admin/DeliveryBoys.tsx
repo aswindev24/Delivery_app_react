@@ -1,7 +1,8 @@
-import React from "react";
-import { View, Text, StyleSheet, TouchableOpacity, Alert, StatusBar } from "react-native";
+//This is the 2nd option in the bottom section of the page named as "Drivers"
 import { useNavigation } from "@react-navigation/native";
 import type { StackNavigationProp } from "@react-navigation/stack";
+import React from "react";
+import { StatusBar, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
 // Define navigation types (update if you have a RootStackParamList)
 type NavigationProp = StackNavigationProp<any>;

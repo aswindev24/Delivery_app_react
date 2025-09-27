@@ -1,14 +1,16 @@
-import React from 'react';
-import { createStackNavigator } from '@react-navigation/stack';
 import { NavigationContainer } from '@react-navigation/native';
-import AdminHome from './AdminHome'; // Your tab navigator
-import login from './login'; // Add your login screen
+import { createStackNavigator } from '@react-navigation/stack';
 import Add_deliveryboy from './Add_deliveryboy';
-import ViewDrivers from './ViewDrivers';
-import EditDriver from './EditDriver';
+import AdminHome from './AdminHome'; // Your tab navigator
 import AssignRoutesToDriver from './AssignRoutesToDriver';
-import PreTaskAssign from './PreTaskAssign';
 import DestinationOrders from './DestinationOrders';
+import EditDriver from './EditDriver';
+import EditRoutes from './EditRoutes';
+import login from './login'; // Add your login screen
+import ManageRoutes from './ManageRoutes';
+import PreTaskAssign from './PreTaskAssign';
+import ViewAllRoutes from './ViewAllRoutes';
+import ViewDrivers from './ViewDrivers';
 
 
 const Stack = createStackNavigator();
@@ -65,6 +67,21 @@ export default function AdminApp() {
             name="DestinationOrders" 
             component={DestinationOrders} 
             options={{ headerShown: false }}
+        />
+        <Stack.Screen 
+          name="ManageRoutes" 
+          component={ManageRoutes} 
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen 
+          name="ViewAllRoutes" 
+          component={ViewAllRoutes} 
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen 
+          name="EditRoutes"
+          component={EditRoutes}
+          options={{ headerShown: false }}
         />
 
         {/* ✅ New DestinationOrders screen */}

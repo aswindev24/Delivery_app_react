@@ -1,20 +1,20 @@
 // AdminLogin.tsx
-import React, { useState } from "react";
-import { 
-  View, 
-  Text, 
-  TextInput, 
-  StyleSheet, 
-  Alert, 
-  TouchableOpacity, 
-  StatusBar,
-  KeyboardAvoidingView,
-  ScrollView,
-  Platform,
-  ActivityIndicator
-} from "react-native";
-import { useRouter } from "expo-router";
 import { LinearGradient } from 'expo-linear-gradient';
+import { useRouter } from "expo-router";
+import React, { useState } from "react";
+import {
+  ActivityIndicator,
+  Alert,
+  KeyboardAvoidingView,
+  Platform,
+  ScrollView,
+  StatusBar,
+  StyleSheet,
+  Text,
+  TextInput,
+  TouchableOpacity,
+  View
+} from "react-native";
 
 // Props for CustomInput
 interface CustomInputProps {

@@ -1,19 +1,19 @@
+import { NavigationProp, useNavigation } from "@react-navigation/native";
+import * as ImagePicker from "expo-image-picker";
 import React, { useState } from "react";
 import {
-  View,
-  Text,
-  StyleSheet,
-  ScrollView,
-  TextInput,
-  TouchableOpacity,
-  StatusBar,
   Alert,
+  Image,
   KeyboardAvoidingView,
   Platform,
-  Image,
+  ScrollView,
+  StatusBar,
+  StyleSheet,
+  Text,
+  TextInput,
+  TouchableOpacity,
+  View,
 } from "react-native";
-import { useNavigation, NavigationProp } from "@react-navigation/native";
-import * as ImagePicker from "expo-image-picker";
 
 // Types
 type RootStackParamList = {
