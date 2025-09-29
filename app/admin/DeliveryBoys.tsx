@@ -116,12 +116,16 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: "#FFFFFF",
+    
   },
-  header: {
+  header: {  
     paddingHorizontal: 24,
     paddingTop: 60,
-    paddingBottom: 32,
+    paddingBottom: 24,
     backgroundColor: "#FFFFFF",
+    borderBottomLeftRadius: 24,
+    borderBottomRightRadius: 24,
+    
   },
   title: {
     fontSize: 32,
@@ -137,8 +141,10 @@ const styles = StyleSheet.create({
   grid: {
     paddingHorizontal: 24,
     flex: 1,
+    backgroundColor:"#f5f5f5ff"
   },
   card: {
+    marginTop:10,
     backgroundColor: "#FFFFFF",
     borderRadius: 16,
     marginBottom: 16,
@@ -197,11 +203,14 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     paddingHorizontal: 24,
     paddingBottom: 32,
+    backgroundColor:"#f5f5f5ff",
+    
     gap: 16,
   },
   statsCard: {
+    
     flex: 1,
-    backgroundColor: "#F9FAFB",
+    backgroundColor: "#ffffffff",
     borderRadius: 12,
     padding: 20,
     alignItems: "center",

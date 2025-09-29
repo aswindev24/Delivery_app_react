@@ -8,7 +8,7 @@ import {
   StyleSheet,
   Text,
   TouchableOpacity,
-  View,
+  View
 } from "react-native";
 
 // Simple emoji icons (replace with vector-icons later)
@@ -48,7 +48,7 @@ export default function AdminHomeScreen() {
       {
         text: "Logout",
         style: "destructive",
-        onPress: () => router.replace("/admin/login"),
+        onPress: () => router.replace("/")
       },
     ]);
   };
